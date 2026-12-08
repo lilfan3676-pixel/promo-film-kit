@@ -1,0 +1,27 @@
+:root {
+  --bg: #0c0c0d;
+  --panel: #141416;
+  --panel-2: #1b1b1e;
+  --line: #2a2a2e;
+  --line-2: #38383d;
+  --ink: #f2f2f3;
+  --mut: #a1a1a8;
+  --sub: #6e6e76;
+  --accent: #ff5a24;
+  --danger: #ff6b5e;
+  --font: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }

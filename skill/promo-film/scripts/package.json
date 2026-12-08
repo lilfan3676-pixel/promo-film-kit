@@ -1,0 +1,9 @@
+{
+  "name": "promo-film-render",
+  "private": true,
+  "type": "module",
+  "description": "Command-line renderer for promo-film-kit (used by the promo-film skill).",
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

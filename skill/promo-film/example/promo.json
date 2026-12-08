@@ -1,0 +1,31 @@
+{
+  "lang": "en",
+  "theme": "dark",
+  "accent": "auto",
+  "appName": "Pawtrail",
+  "appType": "travel",
+  "logo": "logo.png",
+  "shots": ["shot1.png", "shot2.png", "shot3.png"],
+  "tpl": { "intro": 0, "words": 0, "features": 0, "data": 0, "line": 0, "end": 0 },
+  "copy": {
+    "tagline": "WALK · SNIFF · SHARE",
+    "words": [
+      { "word": "FIND", "sub": "Dog-friendly trails near you" },
+      { "word": "WALK", "sub": "Track every route" },
+      { "word": "MEET", "sub": "Other dogs, other humans" },
+      { "word": "SHARE", "sub": "Post the good boy photos" }
+    ],
+    "features": [
+      { "tag": "MAP", "l1": "EVERY TRAIL,", "l2": "DOG-READY.", "sub": "Water stops, off-leash zones, shade.", "chips": ["Off-leash", "Water", "Shade"] },
+      { "tag": "TRACK", "l1": "EVERY WALK,", "l2": "COUNTED.", "sub": "Distance, time and sniff breaks.", "chips": ["Routes", "Streaks", "Stats"] },
+      { "tag": "PACK", "l1": "BETTER", "l2": "TOGETHER.", "sub": "Plan group walks with the neighbours.", "chips": ["Groups", "Events", "Chat"] }
+    ],
+    "lineCap": "OFF THE COUCH.",
+    "line1": "GO",
+    "line2": "OUTSIDE.",
+    "slogan": "Trails, walks and friends for you and your dog.",
+    "url": "PAWTRAIL.APP",
+    "recruit": "BETA NOW OPEN",
+    "recruitSub": "iPhone · TestFlight"
+  }
+}
